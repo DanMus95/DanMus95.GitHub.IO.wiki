@@ -9,7 +9,7 @@
 
 ***
 ### Отчет по практике
-* День 1
-* День 2
-* День 3
-* День 4
+* [День 1](https://github.com/DanMus95/DanMus95.GitHub.IO/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA#%D0%94%D0%B5%D0%BD%D1%8C-1)
+* [День 2](https://github.com/DanMus95/DanMus95.GitHub.IO/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA#%D0%94%D0%B5%D0%BD%D1%8C-2)
+* [День 3](https://github.com/DanMus95/DanMus95.GitHub.IO/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA#%D0%94%D0%B5%D0%BD%D1%8C-3)
+* [День 4](https://github.com/DanMus95/DanMus95.GitHub.IO/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA#%D0%94%D0%B5%D0%BD%D1%8C-4)
