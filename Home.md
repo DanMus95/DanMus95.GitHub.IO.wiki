@@ -26,7 +26,7 @@
 * [День 10](https://github.com/DanMus95/DanMus95.GitHub.IO/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA#%D0%94%D0%B5%D0%BD%D1%8C-10-06072018)
 * [День 11](https://github.com/DanMus95/DanMus95.GitHub.IO/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA#%D0%94%D0%B5%D0%BD%D1%8C-11-09072018)
 * [День 12](https://github.com/DanMus95/DanMus95.GitHub.IO/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA#%D0%94%D0%B5%D0%BD%D1%8C-12-10072018)
-* [День 13](https://github.com/DanMus95/DanMus95.GitHub.IO/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA#%D0%94%D0%B5%D0%BD%D1%8C-13-11072018
+* [День 13](https://github.com/DanMus95/DanMus95.GitHub.IO/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA#%D0%94%D0%B5%D0%BD%D1%8C-13-11072018)
 * [День 14](https://github.com/DanMus95/DanMus95.GitHub.IO/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA#%D0%94%D0%B5%D0%BD%D1%8C-14-12072018)
 * [День 15](https://github.com/DanMus95/DanMus95.GitHub.IO/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA#%D0%94%D0%B5%D0%BD%D1%8C-15-13072018)
 * [День 16](https://github.com/DanMus95/DanMus95.GitHub.IO/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA#%D0%94%D0%B5%D0%BD%D1%8C-16-16072018)
